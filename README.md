@@ -25,13 +25,13 @@ The goal of this project is to apply the data engineering skills learned in the 
 
 This project uses Python 3.15 and the most important packages are:
 
-* [NumPy](http://www.numpy.org/)
-* [Pandas](http://pandas.pydata.org)
-* [matplotlib](http://matplotlib.org/)
-* [scikit-learn](http://scikit-learn.org/stable/)
-* [nltk](https://www.nltk.org/)
-* [sqlalchemy](https://www.sqlalchemy.org/)
-* [dash](https://plot.ly/dash/)
+- [NumPy](http://www.numpy.org/)
+- [Pandas](http://pandas.pydata.org)
+- [matplotlib](http://matplotlib.org/)
+- [scikit-learn](http://scikit-learn.org/stable/)
+- [nltk](https://www.nltk.org/)
+- [sqlalchemy](https://www.sqlalchemy.org/)
+- [dash](https://plot.ly/dash/)
 
 ## Data
 
@@ -176,7 +176,7 @@ As shown in the **Overview of Training Dataset** section the dataset is highly i
 
 In the [TODO.md](TODO.md) file you can find the list of tasks and ongoing activities.
 
-## Licensing and acknowledgements
+## Licensing and Acknowledgements
 
 Have a look at [LICENSE.md](LICENSE.md) and many thanks to [Figure Eight](https://www.figure-eight.com/) for the datasets and more information about its licensing can be find [here](https://web.archive.org/web/20200313080346/https://www.figure-eight.com/datasets/).
 
