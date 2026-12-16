@@ -19,7 +19,7 @@ From the root of the repository, after `uv sync`:
 - `tests/test_dash_app.py`: the Dash app can be created.
 - `tests/test_disaster_response_pipeline.py`: the category and genre helpers, and the predicted category names.
 
-`tests/test_config.py` also has an `if __name__ == "__main__":` block, which is tested too.
+`src/config.py` also has an `if __name__ == "__main__":` block, which is tested too.
 
 ## Fixtures
 
