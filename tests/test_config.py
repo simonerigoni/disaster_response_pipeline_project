@@ -8,6 +8,7 @@ from src import config
 
 
 def test_config_paths():
+    assert config.PROJECT_NAME == "disaster_response_pipeline_project"
     assert config.DATA_FOLDER == "data/"
     assert config.CATEGORIES_FILENAME.endswith("disaster_categories.csv")
     assert config.MESSAGES_FILENAME.endswith("disaster_messages.csv")
@@ -17,6 +18,7 @@ def test_config_paths():
 
 # Printed by `python -m src.config`, in definition order.
 CONSTANTS = [
+    "PROJECT_NAME",
     "DATA_FOLDER",
     "IMAGES_FOLDER",
     "CATEGORIES_FILENAME",

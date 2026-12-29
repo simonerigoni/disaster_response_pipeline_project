@@ -3,7 +3,7 @@
 | src/\_\_init\_\_.py                    |        0 |        0 |    100% |
 | src/classifier/\_\_init\_\_.py         |        0 |        0 |    100% |
 | src/classifier/train.py                |       80 |       30 |     62% |
-| src/config.py                          |       19 |        0 |    100% |
+| src/config.py                          |       21 |        0 |    100% |
 | src/data\_preparation/\_\_init\_\_.py  |        0 |        0 |    100% |
 | src/data\_preparation/etl\_pipeline.py |       44 |        3 |     93% |
-| **TOTAL**                              |  **143** |   **33** | **77%** |
+| **TOTAL**                              |  **145** |   **33** | **77%** |
