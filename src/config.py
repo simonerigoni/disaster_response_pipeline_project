@@ -3,6 +3,7 @@
 # python -m src.config
 
 
+PROJECT_NAME = "disaster_response_pipeline_project"
 DATA_FOLDER = "data/"
 IMAGES_FOLDER = "images/"
 CATEGORIES_FILENAME = DATA_FOLDER + "disaster_categories.csv"
@@ -15,6 +16,7 @@ DEFAULT_TEST_MESSAGE = "Storm at sacred heart of Jesus"
 
 if __name__ == "__main__":
     print("Config")
+    print(f"{PROJECT_NAME = }")
     print(f"{DATA_FOLDER = }")
     print(f"{IMAGES_FOLDER = }")
     print(f"{CATEGORIES_FILENAME = }")
